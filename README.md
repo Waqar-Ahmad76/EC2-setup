@@ -8,6 +8,7 @@ The first step of my hands-on Cloud & DevOps lab practice: setting up an AWS clo
 ![Security](https://img.shields.io/badge/Focus-Cloud%20Security-2E7D32)
 
 ---
+**LinkedIn Post** [Here](https://lnkd.in/p/drw4sGfa)
 
 ## Table of Contents
 
